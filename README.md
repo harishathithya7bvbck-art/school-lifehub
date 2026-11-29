@@ -2,6 +2,8 @@
 
 > **Everything a student needs, all in one place.**
 
+🌐 **Live Web Application**: [https://harishathithya.github.io/school-lifehub/](https://harishathithya.github.io/school-lifehub/)
+
 School Life Hub is a centralized digital platform and student productivity dashboard designed specifically for school students (Classes 6–12), teachers, and school administrators.
 
 ---
@@ -21,17 +23,12 @@ School Life Hub is a centralized digital platform and student productivity dashb
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Live Demo & Getting Started
 
-1. Clone or download the repository:
-   ```bash
-   git clone https://github.com/harishathithya/school-lifehub.git
-   cd school-lifehub
-   ```
+### 1. Open Live Online
+Anyone can access the platform instantly at:
+👉 **[https://harishathithya.github.io/school-lifehub/](https://harishathithya.github.io/school-lifehub/)**
 
-2. Open `index.html` in your browser, or serve it using any local static web server:
-   ```bash
-   python -m http.server 8080
-   ```
-
-3. Visit `http://localhost:8080/` to access the hub.
+### 2. Run Locally
+- Double-click `start-server.bat` in the project root, or
+- Run `python -m http.server 8080` in your terminal and visit `http://localhost:8080/`.
